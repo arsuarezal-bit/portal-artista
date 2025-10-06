@@ -1,0 +1,442 @@
+/* === ESTILOS GENERALES === */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: url("ds.jpg") no-repeat center center fixed;
+  background-size: cover;
+  color: white;
+}
+
+/* === LOGIN === */
+.login-body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.login-container {
+  background: rgb(0, 4, 255);
+  padding: 40px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  text-align: center;
+  width: 320px;
+  box-shadow: 0 0 20px rgb(108, 235, 252);
+}
+
+.login-container h2 {
+  margin-bottom: 20px;
+}
+
+.logo-titulo {
+  display: flex;
+  align-items: center;       
+  justify-content: center;   
+  gap: 10px;                 
+  margin-bottom: 20px;
+}
+.icono-musica {
+  width: 80px;              
+  height: 80px;             
+  border-radius: 50%;       
+  object-fit: cover;        
+  border: 3px solid white;  
+  box-shadow: 0 0 15px rgba(255,255,255,0.5); 
+  margin-bottom: 15px;      
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.login-container input {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  border: none;
+}
+
+.login-container button {
+  background-color: #ff5f7e;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-container button:hover {
+  background-color: #ff3c63;
+}
+
+.error {
+  color: #ffbaba;
+  font-size: 0.9em;
+  margin-top: 10px;
+}
+
+.main-body {
+  background: linear-gradient(135deg, #111, #222);
+  color: white;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+}
+
+header {
+  background-color: #ff5f7e;
+  padding: 20px;
+  border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+}
+
+nav button {
+  background: white;
+  color: #ff5f7e;
+  margin: 10px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+nav button:hover {
+  background: #ff3c63;
+  color: white;
+}
+
+.seccion {
+  display: none;
+  padding: 20px;
+}
+
+.seccion.activa {
+  display: block;
+}
+
+.galeria {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.galeria img {
+  width: 150px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(255,255,255,0.3);
+}
+
+footer {
+  margin-top: 30px;
+  padding: 20px;
+  background: #1a1a1a;
+}
+
+.player {
+  margin: 20px auto;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 20px;
+  width: 320px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 20px rgba(255,255,255,0.2);
+}
+
+.cover {
+  width: 100%;
+  border-radius: 15px;
+  margin-bottom: 10px;
+  animation: spin 20s linear infinite;
+  animation-play-state: paused;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 10px;
+}
+
+.controls button {
+  background: #ff5f7e;
+  border: none;
+  color: white;
+  font-size: 1.2em;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.controls button:hover {
+  background: #ff3c63;
+}
+
+.progress-container {
+  background: rgba(255,255,255,0.3);
+  height: 6px;
+  width: 100%;
+  border-radius: 5px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+#progress {
+  background: #ff5f7e;
+  height: 100%;
+  width: 0%;
+  border-radius: 5px;
+}
+
+.playlist {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+}
+
+.playlist li {
+  padding: 8px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 10px;
+  margin-bottom: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.playlist li:hover {
+  background: rgba(255,255,255,0.3);
+}
+
+/* === VIDEOS === */
+.videos-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+/* === FORMULARIO DE CONTACTO === */
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  width: 80%;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+form input, form textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 1em;
+}
+
+form textarea {
+  height: 100px;
+  resize: none;
+}
+
+form button {
+  background-color: #ff5f7e;
+  border: none;
+  padding: 10px 20px;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background-color: #ff3c63;
+}
+
+#mensajeEnviado {
+  margin-top: 10px;
+  color: #b6ffb6;
+  font-weight: bold;
+}
+/* === TRANSICIONES ENTRE SECCIONES === */
+.seccion {
+  display: none;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.6s ease;
+}
+
+.seccion.activa {
+  display: block;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* === EFECTO DE BOTONES DE NAVEGACIÓN === */
+nav button {
+  background: white;
+  color: #ff5f7e;
+  margin: 10px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+nav button:hover {
+  background: #ff3c63;
+  color: white;
+  transform: scale(1.05);
+}
+
+/* === EFECTO BRILLO AL PASAR SOBRE IMÁGENES === */
+.galeria img {
+  width: 150px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(255,255,255,0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.galeria img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(255,255,255,0.6);
+}
+
+/* === ANIMACIÓN DEL TÍTULO PRINCIPAL === */
+header h1 {
+  animation: slideIn 1s ease forwards;
+  opacity: 0;
+}
+
+@keyframes slideIn {
+  from { transform: translateY(-40px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* === SUAVIDAD EN EL FONDO === */
+.main-body {
+  background: linear-gradient(135deg, #111, #222);
+  color: white;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  transition: background 1s ease;
+}
+@keyframes fondoAnimado {
+  0% { background: linear-gradient(135deg, #1e1e2f, #252547); }
+  50% { background: linear-gradient(135deg, #2a0a4a, #441d5a); }
+  100% { background: linear-gradient(135deg, #1e1e2f, #252547); }
+}
+
+.main-body {
+  animation: fondoAnimado 10s infinite alternate ease-in-out;
+}
+body {
+  font-family: 'Poppins', sans-serif;
+  background: url("ds.jpg") no-repeat center center fixed;
+  background-size: cover;
+  color: white;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: #111;
+  padding: 20px;
+  box-shadow: 0 0 10px black;
+}
+
+header h1 {
+  margin: 0 0 10px;
+}
+
+nav button {
+  background: #ff4081;
+  border: none;
+  color: white;
+  margin: 5px;
+  padding: 10px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+nav button:hover {
+  background: #ff79b0;
+}
+
+.seccion {
+  display: none;
+  padding: 30px;
+  animation: fadeIn 0.5s ease;
+}
+
+.seccion.activa {
+  display: block;
+}
+
+.player img {
+  width: 150px;
+  border-radius: 10px;
+}
+
+.controls button {
+  margin: 10px;
+  font-size: 20px;
+}
+
+.progress-container {
+  background: #555;
+  width: 80%;
+  margin: 10px auto;
+  height: 6px;
+  border-radius: 5px;
+}
+
+#progress {
+  background: #ff4081;
+  height: 6px;
+  width: 0%;
+  border-radius: 5px;
+}
+
+footer {
+  background: #111;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+.seccion {
+  display: none;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.seccion.activa {
+  display: block;
+  opacity: 1;
+}
+
+.cerrar-btn {
+  background-color: #ff4b5c;
+  color: white;
+  font-weight: bold;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.cerrar-btn:hover {
+  background-color: #ff1e38;
+}

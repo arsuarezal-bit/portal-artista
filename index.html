@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artista - Música y más</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="main-body">
+
+  <header>
+    <h1>🎤 Portal Musical del Artista</h1>
+    <nav>
+      <button onclick="mostrarSeccion('musica')">🎵 Música</button>
+      <button onclick="mostrarSeccion('galeria')">🖼️ Galería</button>
+      <button onclick="mostrarSeccion('bio')">📖 Biografía</button>
+      <button onclick="mostrarSeccion('videos')">🎬 Videos</button>
+      <button onclick="mostrarSeccion('contacto')">📩 Contacto</button>
+      <button onclick="cerrarSesion()" class="cerrar-btn">🚪 Cerrar sesión</button>
+    </nav>
+  </header>
+
+  <main id="contenido">
+  <!-- 🎵 SECCIÓN MÚSICA -->
+  <section id="musica" class="seccion activa">
+    <h2>🎵 Mis Canciones</h2>
+    <div class="player">
+      <img id="cover" src="cover1.jpg" alt="Portada del álbum">
+      <h3 id="titulo">Canción 1 - Nombre del Artista</h3>
+
+      <audio id="audio" src="musica1.mp3"></audio>
+
+      <div class="controls">
+        <button onclick="prevSong()">⏮️</button>
+        <button onclick="audio.play()">▶️</button>
+        <button onclick="nextSong()">⏭️</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🖼️ SECCIÓN GALERÍA -->
+  <section id="galeria" class="seccion">
+    <h2>🖼️ Galería</h2>
+    <div class="galeria">
+      <img src="foto1.jpg" alt="Foto del artista">
+      <img src="foto2.jpg" alt="En concierto">
+      <img src="foto3.jpg" alt="Detrás de cámaras">
+    </div>
+  </section>
+
+  <!-- 📖 SECCIÓN BIOGRAFÍA -->
+  <section id="bio" class="seccion">
+    <h2>📖 Biografía</h2>
+    <p>Nombre del artista, trayectoria, inspiración, logros y próximos proyectos.</p>
+  </section>
+
+  <!-- 🎬 SECCIÓN VIDEOS -->
+  <section id="videos" class="seccion">
+    <h2>🎬 Videos</h2>
+    <iframe width="300" height="200" src="https://www.youtube.com/embed/VIDEO_ID"></iframe>
+  </section>
+
+  <!-- 📩 SECCIÓN CONTACTO -->
+  <section id="contacto" class="seccion">
+    <h2>📩 Contáctame</h2>
+    <form id="formContacto">
+      <input type="text" placeholder="Tu nombre" required>
+      <input type="email" placeholder="Tu correo" required>
+      <textarea placeholder="Tu mensaje"></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+</main>
+
+  <footer>
+    <p>Sígueme en redes: 
+      <a href="#">Instagram</a> | 
+      <a href="#">Spotify</a> | 
+      <a href="#">YouTube</a>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
